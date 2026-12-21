@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Lift Aluminium Laptop Stand">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#FF8A3D" opacity=".07"/>
+<path d="M220 440L400 330l180 110" stroke="#F5F7FA" stroke-width="20" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M400 330v110" stroke="#94A3B8" stroke-width="14"/>
+<path d="M260 310l300-70 20 80-300 70z" fill="#0B1120" stroke="#94A3B8" stroke-width="4"/><path d="M285 305l230-52 10 38-230 52z" fill="#151B2B"/><circle cx="520" cy="272" r="7" fill="#FF8A3D"/>
+<path d="M200 460h400" stroke="#FF8A3D" stroke-width="6" stroke-linecap="round"/>
+</svg>

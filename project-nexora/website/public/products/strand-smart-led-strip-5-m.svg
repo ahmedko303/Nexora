@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Strand Smart LED Strip 5 m">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#FF8A3D" opacity=".07"/>
+<path d="M150 300 C 260 220, 330 380, 400 300 S 540 220, 650 300" stroke="#0B1120" stroke-width="26" fill="none" stroke-linecap="round"/><circle cx="150" cy="300" r="9" fill="#FF8A3D"/><circle cx="188" cy="331" r="9" fill="#4D8DFF"/><circle cx="226" cy="355" r="9" fill="#F5F7FA"/><circle cx="264" cy="369" r="9" fill="#FF8A3D"/><circle cx="302" cy="368" r="9" fill="#FF8A3D"/><circle cx="340" cy="353" r="9" fill="#4D8DFF"/><circle cx="378" cy="328" r="9" fill="#F5F7FA"/><circle cx="416" cy="297" r="9" fill="#FF8A3D"/><circle cx="454" cy="267" r="9" fill="#FF8A3D"/><circle cx="492" cy="243" r="9" fill="#4D8DFF"/><circle cx="530" cy="231" r="9" fill="#F5F7FA"/><circle cx="568" cy="233" r="9" fill="#FF8A3D"/><circle cx="606" cy="248" r="9" fill="#FF8A3D"/><circle cx="644" cy="274" r="9" fill="#4D8DFF"/><circle cx="682" cy="306" r="9" fill="#F5F7FA"/><circle cx="720" cy="336" r="9" fill="#FF8A3D"/><circle cx="758" cy="359" r="9" fill="#FF8A3D"/>
+<rect x="610" y="380" width="80" height="48" rx="12" fill="#F5F7FA"/><circle cx="650" cy="404" r="9" fill="#FF8A3D"/>
+</svg>

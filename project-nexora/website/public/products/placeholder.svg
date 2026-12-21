@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Nova Control Mousepad XL">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#4D8DFF" opacity=".07"/>
+<rect x="120" y="200" width="560" height="250" rx="34" fill="#0B1120" stroke="#4D8DFF" stroke-width="5" stroke-dasharray="14 10"/>
+<rect x="140" y="220" width="520" height="210" rx="24" fill="#151B2B"/>
+<path d="M170 400l90-70 70 40 90-90 80 60 80-70" stroke="#4D8DFF" stroke-width="5" fill="none"/>
+<rect x="520" y="290" width="62" height="92" rx="30" fill="#F5F7FA"/>
+</svg>

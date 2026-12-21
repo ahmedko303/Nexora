@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Vector Pro Wireless Mouse">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#4D8DFF" opacity=".07"/>
+<path d="M400 150c-70 0-110 55-110 130v70c0 80 50 130 110 130s110-50 110-130v-70c0-75-40-130-110-130z" fill="#F5F7FA"/>
+<path d="M400 150v130M290 280h220" stroke="#0B1120" stroke-width="5" fill="none"/>
+<rect x="385" y="190" width="30" height="58" rx="15" fill="#4D8DFF"/>
+<path d="M300 400c30 40 70 60 100 60s70-20 100-60" stroke="#4D8DFF" stroke-width="5" fill="none" opacity=".9"/>
+</svg>

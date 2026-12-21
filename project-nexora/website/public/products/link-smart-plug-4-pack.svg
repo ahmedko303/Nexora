@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Link Smart Plug 4-Pack">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#4D8DFF" opacity=".07"/>
+<rect x="260" y="200" width="150" height="200" rx="30" fill="#F5F7FA"/><circle cx="335" cy="250" r="9" fill="#0B1120"/><circle cx="305" cy="300" r="8" fill="#0B1120"/><circle cx="365" cy="300" r="8" fill="#0B1120"/>
+<circle cx="335" cy="360" r="12" fill="#4D8DFF"/>
+<rect x="440" y="250" width="110" height="150" rx="26" fill="#F5F7FA" opacity=".85"/><circle cx="495" cy="375" r="9" fill="#4D8DFF"/>
+</svg>

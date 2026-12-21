@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Halo Smart Desk Lamp">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#FF8A3D" opacity=".07"/>
+<ellipse cx="330" cy="440" rx="110" ry="22" fill="#F5F7FA"/><path d="M330 430L380 250 520 190" stroke="#F5F7FA" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M470 170l110 40-50 90z" fill="#0B1120" stroke="#94A3B8" stroke-width="4"/><path d="M505 285l50-80" stroke="#FF8A3D" stroke-width="8"/>
+<path d="M515 310l30 90M545 305l50 80M485 318l-10 90" stroke="#FF8A3D" stroke-width="5" opacity=".5"/>
+<circle cx="330" cy="430" r="14" fill="#FF8A3D"/>
+</svg>

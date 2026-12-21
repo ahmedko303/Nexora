@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Drift True Wireless Earbuds">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#4D8DFF" opacity=".07"/>
+<rect x="270" y="300" width="260" height="170" rx="60" fill="#0B1120" stroke="#94A3B8" stroke-width="4"/>
+<path d="M270 360h260" stroke="#94A3B8" stroke-width="3"/><circle cx="400" cy="335" r="9" fill="#4D8DFF"/>
+<g fill="#F5F7FA"><ellipse cx="330" cy="220" rx="34" ry="44"/><rect x="316" y="240" width="22" height="70" rx="11"/>
+<ellipse cx="470" cy="220" rx="34" ry="44"/><rect x="462" y="240" width="22" height="70" rx="11"/></g>
+<circle cx="330" cy="216" r="12" fill="#4D8DFF"/><circle cx="470" cy="216" r="12" fill="#4D8DFF"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ergo One Mesh Office Chair">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#FF8A3D" opacity=".07"/>
+<rect x="310" y="120" width="180" height="210" rx="50" fill="#0B1120" stroke="#94A3B8" stroke-width="4"/><rect x="335" y="150" width="130" height="150" rx="34" fill="#FF8A3D" opacity=".9"/>
+<rect x="290" y="345" width="220" height="56" rx="26" fill="#F5F7FA"/><path d="M300 360h-50v-60h40M500 360h50v-60h-40" stroke="#94A3B8" stroke-width="12" fill="none" stroke-linecap="round"/>
+<rect x="388" y="400" width="24" height="60" fill="#94A3B8"/><path d="M290 480h220M330 470l-50 24M470 470l50 24" stroke="#F5F7FA" stroke-width="12" stroke-linecap="round"/>
+<g fill="#0B1120"><circle cx="270" cy="500" r="14"/><circle cx="400" cy="500" r="14"/><circle cx="530" cy="500" r="14"/></g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Tidy Cable Management Kit">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#4D8DFF" opacity=".07"/>
+<circle cx="400" cy="300" r="120" fill="none" stroke="#F5F7FA" stroke-width="22"/><circle cx="400" cy="300" r="70" fill="none" stroke="#94A3B8" stroke-width="18"/>
+<circle cx="400" cy="300" r="26" fill="#4D8DFF"/><path d="M510 340c50 30 90 60 130 40" stroke="#F5F7FA" stroke-width="16" fill="none" stroke-linecap="round"/>
+<g fill="#0B1120" stroke="#4D8DFF" stroke-width="4"><rect x="170" y="400" width="70" height="30" rx="15"/><rect x="250" y="425" width="70" height="30" rx="15"/></g>
+</svg>

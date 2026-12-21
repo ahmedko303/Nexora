@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Breeze Air Quality Monitor">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#4D8DFF" opacity=".07"/>
+<rect x="300" y="170" width="200" height="270" rx="60" fill="#F5F7FA"/>
+<circle cx="400" cy="270" r="62" fill="#0B1120"/><circle cx="400" cy="270" r="62" fill="none" stroke="#4D8DFF" stroke-width="8" stroke-dasharray="120 60"/>
+<text x="400" y="282" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#F5F7FA" text-anchor="middle">42</text>
+<g stroke="#94A3B8" stroke-width="5" stroke-linecap="round"><path d="M340 372h120M340 392h120M340 412h120"/></g>
+</svg>

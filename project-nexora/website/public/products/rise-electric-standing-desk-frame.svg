@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Rise Electric Standing Desk Frame">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#4D8DFF" opacity=".07"/>
+<rect x="150" y="230" width="500" height="34" rx="10" fill="#F5F7FA"/><rect x="190" y="264" width="26" height="210" fill="#94A3B8"/><rect x="584" y="264" width="26" height="210" fill="#94A3B8"/>
+<rect x="160" y="466" width="100" height="16" rx="8" fill="#94A3B8"/><rect x="540" y="466" width="100" height="16" rx="8" fill="#94A3B8"/>
+<rect x="340" y="272" width="120" height="44" rx="10" fill="#0B1120" stroke="#4D8DFF" stroke-width="4"/><circle cx="380" cy="294" r="8" fill="#4D8DFF"/><circle cx="420" cy="294" r="8" fill="#94A3B8"/>
+<path d="M190 330h420" stroke="#94A3B8" stroke-width="10"/>
+</svg>

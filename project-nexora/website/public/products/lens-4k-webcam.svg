@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Lens 4K Webcam">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#FF8A3D" opacity=".07"/>
+<rect x="330" y="150" width="140" height="150" rx="40" fill="#F5F7FA"/>
+<circle cx="400" cy="215" r="48" fill="#0B1120"/><circle cx="400" cy="215" r="28" fill="#151B2B" stroke="#FF8A3D" stroke-width="6"/><circle cx="400" cy="215" r="9" fill="#4D8DFF"/>
+<circle cx="446" cy="172" r="6" fill="#FF8A3D"/>
+<rect x="385" y="300" width="30" height="60" fill="#94A3B8"/><rect x="300" y="355" width="200" height="30" rx="15" fill="#0B1120" stroke="#94A3B8" stroke-width="3"/>
+</svg>

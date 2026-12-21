@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Span Dual Monitor Arm">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#4D8DFF" opacity=".07"/>
+<rect x="170" y="150" width="30" height="330" rx="10" fill="#94A3B8"/><path d="M185 200h200l70 40" stroke="#F5F7FA" stroke-width="22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185 300h160l60 36" stroke="#F5F7FA" stroke-width="22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="450" y="190" width="170" height="110" rx="10" fill="#0B1120" stroke="#4D8DFF" stroke-width="5"/><rect x="430" y="300" width="170" height="110" rx="10" fill="#0B1120" stroke="#94A3B8" stroke-width="5"/>
+<circle cx="385" cy="200" r="12" fill="#4D8DFF"/><circle cx="345" cy="300" r="12" fill="#4D8DFF"/>
+</svg>

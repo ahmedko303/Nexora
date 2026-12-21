@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ultra 34" Ultrawide Curved Monitor">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#FF8A3D" opacity=".07"/>
+<rect x="96.0" y="111" width="608" height="278" rx="18" fill="#0B1120" stroke="#94A3B8" stroke-width="4"/>
+<rect x="110.0" y="125" width="580" height="250" rx="8" fill="#151B2B"/>
+<rect x="138.0" y="153" width="220" height="16" rx="8" fill="#FF8A3D"/>
+<g fill="#4D8DFF" opacity=".85"><rect x="138.0" y="265" width="34" height="80"/><rect x="186.0" y="235" width="34" height="110"/><rect x="234.0" y="285" width="34" height="60"/><rect x="282.0" y="250" width="34" height="95" fill="#FF8A3D"/></g>
+<path d="M429 315l60-50 50 30 60-70 60 50" stroke="#F5F7FA" stroke-width="5" fill="none"/>
+<rect x="385" y="389" width="30" height="51" fill="#94A3B8"/><rect x="320" y="430" width="160" height="14" rx="7" fill="#F5F7FA"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Link Wi-Fi 6 USB Adapter">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#4D8DFF" opacity=".07"/>
+<rect x="230" y="270" width="140" height="100" rx="16" fill="#F5F7FA"/><rect x="370" y="290" width="150" height="60" rx="6" fill="#94A3B8"/><rect x="520" y="302" width="40" height="36" rx="4" fill="#0B1120"/>
+<g stroke="#4D8DFF" stroke-width="7" fill="none" stroke-linecap="round"><path d="M270 240c30-30 60-30 90 0"/><path d="M250 215c50-50 100-50 150 0"/></g><circle cx="300" cy="320" r="8" fill="#4D8DFF"/>
+</svg>

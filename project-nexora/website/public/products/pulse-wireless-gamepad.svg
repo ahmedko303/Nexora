@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Pulse Wireless Gamepad">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#FF8A3D" opacity=".07"/>
+<path d="M250 230h300c60 0 100 60 110 140 6 60-36 90-76 60l-70-60H286l-70 60c-40 30-82 0-76-60 10-80 50-140 110-140z" fill="#F5F7FA"/>
+<circle cx="290" cy="290" r="38" fill="#0B1120"/><circle cx="290" cy="290" r="18" fill="#FF8A3D"/>
+<circle cx="470" cy="340" r="32" fill="#0B1120"/><circle cx="470" cy="340" r="14" fill="#94A3B8"/>
+<g fill="#FF8A3D"><circle cx="540" cy="270" r="14"/><circle cx="580" cy="300" r="14" fill="#4D8DFF"/><circle cx="500" cy="300" r="14" fill="#94A3B8"/><circle cx="540" cy="330" r="14" fill="#FF8A3D"/></g>
+<path d="M340 330h60M370 300v60" stroke="#0B1120" stroke-width="12" stroke-linecap="round"/>
+</svg>

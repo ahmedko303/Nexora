@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Vista 32" 4K Monitor">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#4D8DFF" opacity=".07"/>
+<rect x="146.0" y="91" width="508" height="318" rx="18" fill="#0B1120" stroke="#94A3B8" stroke-width="4"/>
+<rect x="160.0" y="105" width="480" height="290" rx="8" fill="#151B2B"/>
+<rect x="188.0" y="133" width="182" height="16" rx="8" fill="#4D8DFF"/>
+<g fill="#4D8DFF" opacity=".85"><rect x="188.0" y="285" width="34" height="80"/><rect x="236.0" y="255" width="34" height="110"/><rect x="284.0" y="305" width="34" height="60"/><rect x="332.0" y="270" width="34" height="95" fill="#4D8DFF"/></g>
+<path d="M424 335l60-50 50 30 60-70 60 50" stroke="#F5F7FA" stroke-width="5" fill="none"/>
+<rect x="385" y="409" width="30" height="31" fill="#94A3B8"/><rect x="320" y="435" width="160" height="14" rx="7" fill="#F5F7FA"/>
+</svg>

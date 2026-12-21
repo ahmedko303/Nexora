@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Vault Portable SSD 1 TB">
+<rect width="800" height="600" fill="#151B2B"/>
+<ellipse cx="400" cy="500" rx="260" ry="28" fill="#0B1120" opacity=".75"/>
+<circle cx="400" cy="290" r="210" fill="#4D8DFF" opacity=".07"/>
+<rect x="250" y="200" width="300" height="220" rx="34" fill="#F5F7FA" transform="rotate(-8 400 310)"/>
+<rect x="290" y="245" width="130" height="14" rx="7" fill="#0B1120" transform="rotate(-8 400 310)"/>
+<rect x="290" y="275" width="80" height="10" rx="5" fill="#94A3B8" transform="rotate(-8 400 310)"/>
+<rect x="470" y="372" width="54" height="22" rx="5" fill="#4D8DFF" transform="rotate(-8 400 310)"/>
+</svg>
